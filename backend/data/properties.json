@@ -1,0 +1,26 @@
+[
+  {
+    "id": "2237ea40-ee6d-4ff6-a954-393a2735a6b3",
+    "title": "3-BHK",
+    "description": "XYZ",
+    "price": 12000,
+    "type": "buy",
+    "location": "XYZ",
+    "status": "sold",
+    "ownerId": "cc77cb99-3f0e-49eb-b8af-c5c770197a02",
+    "buyerId": "38c6f67c-5f44-4ce2-99d1-5838e60bbed3",
+    "createdAt": "2025-09-23T19:31:37.638Z"
+  },
+  {
+    "id": "0159c871-03e9-4258-b8a6-e7721e49bf9c",
+    "title": "5-BHK-flat",
+    "description": "Not more than 10 persons allowed",
+    "price": 50000,
+    "type": "rent",
+    "location": "Dhuri",
+    "status": "rented",
+    "ownerId": "38c6f67c-5f44-4ce2-99d1-5838e60bbed3",
+    "buyerId": "cc77cb99-3f0e-49eb-b8af-c5c770197a02",
+    "createdAt": "2025-09-24T08:59:41.597Z"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "cc77cb99-3f0e-49eb-b8af-c5c770197a02",
+    "name": "Arush",
+    "email": "arush@gmail.com",
+    "passwordHash": "$2b$10$0GfWs95j8ijTmwYDYiil7OqvrqKJVUseYo6jsRqSk4.VEL80Ahws2",
+    "createdAt": "2025-09-23T19:30:45.692Z"
+  },
+  {
+    "id": "38c6f67c-5f44-4ce2-99d1-5838e60bbed3",
+    "name": "Aryan",
+    "email": "aryan@gmail.com",
+    "passwordHash": "$2b$10$n8wG1kCmXP2GwfF7taJzO.M1334Z9blenPUKkH7Tgb74wQCEsW2zO",
+    "createdAt": "2025-09-23T19:32:10.758Z"
+  }
+]
