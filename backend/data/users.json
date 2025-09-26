@@ -12,5 +12,12 @@
     "email": "aryan@gmail.com",
     "passwordHash": "$2b$10$n8wG1kCmXP2GwfF7taJzO.M1334Z9blenPUKkH7Tgb74wQCEsW2zO",
     "createdAt": "2025-09-23T19:32:10.758Z"
+  },
+  {
+    "id": "c0f43c41-d476-466a-88ee-21b0ebed5f4e",
+    "name": "ram",
+    "email": "ram@gmail.com",
+    "passwordHash": "$2b$10$1k5h5ggEP2ubk18scZHDLeUpnhHnJRW9x3GrAKQ2o0H4Z/AeNgMcK",
+    "createdAt": "2025-09-26T11:51:25.294Z"
   }
 ]
